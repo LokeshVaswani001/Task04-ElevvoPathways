@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>My Personal Blog</h1>
+    <input type="text" id="searchInput" placeholder="🔍 Search posts...">
+  </header>
+
+  <!-- Filters -->
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="tech">Tech</button>
+    <button class="filter-btn" data-category="travel">Travel</button>
+    <button class="filter-btn" data-category="food">Food</button>
+  </div>
+
+  <!-- Blog Posts -->
+  <section id="postsContainer" class="posts-grid"></section>
+
+  <!-- Pagination -->
+  <div id="pagination" class="pagination"></div>
+
+  <footer class="footer">
+    <p>© 2025 My Personal Blog | Designed with ❤️ by Lokesh Kumar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
